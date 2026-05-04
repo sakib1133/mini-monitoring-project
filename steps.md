@@ -16,6 +16,6 @@ docker-compose up -d
 
 ## Ports
 - Prometheus → 9090
-- Grafana → 3000
+- Grafana → 3001
 - Node Exporter → 9100
 - cAdvisor → 8080
